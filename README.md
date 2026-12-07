@@ -38,7 +38,7 @@ const yotonick = {
   </a>
   <br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,figma,vercel,windows&theme=dark&perline=8" alt="tools"/>
+    <img src="https://skillicons.dev/icons?i=blender,git,github,githubactions,vscode,figma,vercel,windows&theme=dark&perline=8" alt="tools"/>
   </a>
 </p>
 
@@ -47,16 +47,16 @@ const yotonick = {
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Yotonick&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=6e00ff&text_color=c9d1d9&count_private=true" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yotonick&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=c9d1d9&langs_count=8" alt="top languages"/>
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile details"/>
+</p>
+
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="top languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Yotonick&theme=tokyonight&hide_border=true&background=0d1117&ring=6e00ff&fire=00f0ff&currStreakLabel=00f0ff" alt="streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yotonick&bg_color=0d1117&color=00f0ff&line=6e00ff&point=ffffff&area=true&area_color=6e00ff&hide_border=true" alt="activity graph"/>
 </p>
 
 ---
